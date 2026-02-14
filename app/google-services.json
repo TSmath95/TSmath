@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "473756636445",
+    "project_id": "tsmath-v1",
+    "storage_bucket": "tsmath-v1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473756636445:android:c9544918078c6b14ecfdf4",
+        "android_client_info": {
+          "package_name": "com.tsmath.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "473756636445-dldfnsfnk9ak3m0k1602uvpdgkrk0sao.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tsmath.app",
+            "certificate_hash": "36eacdcf1e0251ac434836edbca3ffc78c907eed"
+          }
+        },
+        {
+          "client_id": "473756636445-0s40o3p0hvsunif9rh49un7f85lacpj8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJ3RWkercIklZ4m7fMJyFcho1OYOPGJBU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "473756636445-0s40o3p0hvsunif9rh49un7f85lacpj8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
